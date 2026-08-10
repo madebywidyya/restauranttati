@@ -1,0 +1,857 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tatai Kusmiati Kuliner</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="header">
+
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            <span class="logo-icon">TK</span>
+
+            <span>
+                Tatai Kusmiati
+                <small>Kuliner Nusantara</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+        <div class="nav-content" id="navContent">
+
+            <div class="nav-links">
+
+                <a href="#home">Home</a>
+
+                <a href="#menu">Menu</a>
+
+                <a href="#about">About</a>
+
+                <a href="#promo">Promo</a>
+
+                <a href="#gallery">Gallery</a>
+
+                <a href="#contact">Contact</a>
+
+            </div>
+
+            <div class="nav-tools">
+
+                <div class="search-box">
+
+                    🔍
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Cari makanan..."
+                    >
+
+                </div>
+
+                <select id="language">
+
+                    <option value="id">
+                        🇮🇩 ID
+                    </option>
+
+                    <option value="en">
+                        🇬🇧 EN
+                    </option>
+
+                </select>
+
+                <button
+                    class="cart-button"
+                    id="cartButton"
+                >
+
+                    🛒
+
+                    <span id="cartCount">
+                        0
+                    </span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<main>
+
+<section
+    class="hero"
+    id="home"
+>
+
+    <div class="hero-content">
+
+        <p class="eyebrow">
+            RASA NUSANTARA • ALAMI • HANGAT
+        </p>
+
+        <h1>
+
+            Sehangat Rumah,
+
+            <em>
+                Selezat Indonesia.
+            </em>
+
+        </h1>
+
+        <p class="hero-description">
+
+            Nikmati cita rasa makanan Indonesia
+            yang dibuat dengan bahan pilihan
+            dan sentuhan rasa rumahan.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a
+                href="#menu"
+                class="btn btn-primary"
+            >
+                Lihat Menu
+            </a>
+
+            <a
+                href="#about"
+                class="btn btn-secondary"
+            >
+                Cerita Kami
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- SLIDER -->
+
+    <div class="slider">
+
+        <div class="slider-image">
+
+            <img
+                id="heroImage"
+                src="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=1200&q=85"
+                alt="Soto Banyumas"
+            >
+
+            <div class="slider-caption">
+
+                <span id="slideNumber">
+                    01
+                </span>
+
+                <strong id="slideTitle">
+                    Soto Banyumas
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <button
+            class="slider-button prev"
+            id="prevSlide"
+        >
+            ‹
+        </button>
+
+        <button
+            class="slider-button next"
+            id="nextSlide"
+        >
+            ›
+        </button>
+
+
+        <div
+            class="slider-dots"
+            id="sliderDots"
+        ></div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= INTRO ================= -->
+
+<section class="intro">
+
+    <div>
+
+        <strong>
+            01
+        </strong>
+
+        <span>
+            Cita Rasa Nusantara
+        </span>
+
+    </div>
+
+    <div>
+
+        <strong>
+            02
+        </strong>
+
+        <span>
+            Bahan Pilihan
+        </span>
+
+    </div>
+
+    <div>
+
+        <strong>
+            03
+        </strong>
+
+        <span>
+            Pesan Mudah
+        </span>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MENU ================= -->
+
+<section
+    class="section"
+    id="menu"
+>
+
+    <div class="section-title">
+
+        <p class="eyebrow">
+            MENU FAVORIT
+        </p>
+
+        <h2>
+            Rasa yang Bikin
+            <em>Kangen.</em>
+        </h2>
+
+        <p>
+            Pilihan makanan Indonesia
+            untuk menemani setiap momen.
+        </p>
+
+    </div>
+
+
+    <div
+        class="menu-grid"
+        id="menuGrid"
+    >
+
+
+        <!-- SOTO -->
+
+        <article
+            class="food-card"
+            data-name="soto banyumas"
+        >
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80"
+                    alt="Soto Banyumas"
+                >
+
+                <span class="tag">
+                    Best Seller
+                </span>
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Soto Banyumas
+                </h3>
+
+                <p>
+                    Kuah gurih hangat dengan
+                    suwiran ayam dan pelengkap khas.
+                </p>
+
+                <div class="food-bottom">
+
+                    <strong>
+                        Rp18.000
+                    </strong>
+
+                    <button
+                        class="add-cart"
+                        data-name="Soto Banyumas"
+                        data-price="18000"
+                    >
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- JASUKE -->
+
+        <article
+            class="food-card"
+            data-name="jasuke jagung susu keju"
+        >
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1498579397066-22750a3cb424?auto=format&fit=crop&w=700&q=80"
+                    alt="Jasuke"
+                >
+
+                <span class="tag">
+                    Favorit
+                </span>
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Jasuke
+                </h3>
+
+                <p>
+                    Jagung manis dengan susu
+                    dan keju yang creamy.
+                </p>
+
+                <div class="food-bottom">
+
+                    <strong>
+                        Rp12.000
+                    </strong>
+
+                    <button
+                        class="add-cart"
+                        data-name="Jasuke"
+                        data-price="12000"
+                    >
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- GORENGAN -->
+
+        <article
+            class="food-card"
+            data-name="gorengan bakwan tahu tempe"
+        >
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1625398407796-82650a8c135f?auto=format&fit=crop&w=700&q=80"
+                    alt="Gorengan"
+                >
+
+                <span class="tag">
+                    Hangat
+                </span>
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Paket Gorengan
+                </h3>
+
+                <p>
+                    Bakwan, tahu dan tempe
+                    goreng renyah.
+                </p>
+
+                <div class="food-bottom">
+
+                    <strong>
+                        Rp15.000
+                    </strong>
+
+                    <button
+                        class="add-cart"
+                        data-name="Paket Gorengan"
+                        data-price="15000"
+                    >
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- NASI AYAM -->
+
+        <article
+            class="food-card"
+            data-name="nasi ayam nusantara"
+        >
+
+            <div class="food-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=700&q=80"
+                    alt="Nasi Ayam"
+                >
+
+            </div>
+
+
+            <div class="food-info">
+
+                <h3>
+                    Nasi Ayam Nusantara
+                </h3>
+
+                <p>
+                    Nasi hangat, ayam berbumbu,
+                    sambal dan lalapan.
+                </p>
+
+                <div class="food-bottom">
+
+                    <strong>
+                        Rp25.000
+                    </strong>
+
+                    <button
+                        class="add-cart"
+                        data-name="Nasi Ayam Nusantara"
+                        data-price="25000"
+                    >
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <p
+        class="empty-search"
+        id="emptySearch"
+    >
+        Menu tidak ditemukan.
+    </p>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section
+    class="about"
+    id="about"
+>
+
+    <div class="about-image">
+
+        <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85"
+            alt="Restoran Tatai Kusmiati"
+        >
+
+    </div>
+
+
+    <div class="about-content">
+
+        <p class="eyebrow">
+            TENTANG KAMI
+        </p>
+
+        <h2>
+
+            Berawal dari meja makan,
+            tumbuh menjadi
+            <em>cerita.</em>
+
+        </h2>
+
+        <p>
+
+            Tatai Kusmiati Kuliner hadir
+            untuk membawa rasa Indonesia
+            lebih dekat.
+
+            Kami percaya makanan bukan
+            hanya tentang rasa, tetapi juga
+            tentang kebersamaan.
+
+        </p>
+
+
+        <div class="values">
+
+            <div>
+                🌿
+                <strong>
+                    Fresh
+                </strong>
+            </div>
+
+            <div>
+                🥘
+                <strong>
+                    Lokal
+                </strong>
+            </div>
+
+            <div>
+                💚
+                <strong>
+                    Hangat
+                </strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROMO ================= -->
+
+<section
+    class="promo"
+    id="promo"
+>
+
+    <div>
+
+        <p class="eyebrow">
+            PROMO MINGGU INI
+        </p>
+
+        <h2>
+
+            Paket Hemat
+            <em>Nusantara.</em>
+
+        </h2>
+
+        <p>
+
+            Nikmati menu pilihan dengan
+            harga spesial untuk kamu
+            dan keluarga.
+
+        </p>
+
+        <button
+            class="btn btn-promo"
+            id="promoButton"
+        >
+            Ambil Promo
+        </button>
+
+    </div>
+
+
+    <div class="promo-food">
+        🍲
+        +
+        🌽
+        +
+        🥟
+    </div>
+
+</section>
+
+
+<!-- ================= GALLERY ================= -->
+
+<section
+    class="section"
+    id="gallery"
+>
+
+    <div class="section-title">
+
+        <p class="eyebrow">
+            DARI DAPUR KAMI
+        </p>
+
+        <h2>
+
+            Potongan Kecil
+            dari <em>Nusantara.</em>
+
+        </h2>
+
+    </div>
+
+
+    <div class="gallery">
+
+        <img
+            src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=700&q=80"
+            alt="Makanan Indonesia"
+        >
+
+        <img
+            src="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=700&q=80"
+            alt="Hidangan Indonesia"
+        >
+
+        <img
+            src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80"
+            alt="Soto"
+        >
+
+        <img
+            src="https://images.unsplash.com/photo-1498579397066-22750a3cb424?auto=format&fit=crop&w=700&q=80"
+            alt="Kuliner"
+        >
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section
+    class="contact"
+    id="contact"
+>
+
+    <div>
+
+        <p class="eyebrow">
+            KUNJUNGI KAMI
+        </p>
+
+        <h2>
+
+            Mari makan,
+            <em>mari bercerita.</em>
+
+        </h2>
+
+    </div>
+
+
+    <div class="contact-card">
+
+        <p>
+            📍 Tatai Kusmiati Kuliner
+        </p>
+
+        <p>
+            📞 +62 821-1885-6097
+        </p>
+
+        <p>
+            🕘 Setiap hari • 08.00–22.00
+        </p>
+
+        <a
+            class="btn btn-primary"
+            href="https://wa.me/6282118856097?text=Halo%20kak!!%20aku%20mau%20pesan%20nih%20menu%20makanan%20di%20resto%20ini%20ya..."
+            target="_blank"
+        >
+            Chat WhatsApp
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= CART ================= -->
+
+<aside
+    class="cart-drawer"
+    id="cartDrawer"
+>
+
+    <div class="cart-header">
+
+        <h2>
+            Keranjang
+        </h2>
+
+        <button id="closeCart">
+            ×
+        </button>
+
+    </div>
+
+
+    <div
+        class="cart-items"
+        id="cartItems"
+    ></div>
+
+
+    <div class="cart-footer">
+
+        <div>
+
+            <span>
+                Total
+            </span>
+
+            <strong id="cartTotal">
+                Rp0
+            </strong>
+
+        </div>
+
+        <button
+            id="checkout"
+            class="checkout"
+        >
+            Pesan via WhatsApp
+        </button>
+
+    </div>
+
+</aside>
+
+
+<div
+    class="overlay"
+    id="overlay"
+></div>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div>
+
+        <h2>
+            Tatai Kusmiati
+        </h2>
+
+        <p>
+            Kuliner Nusantara •
+            Rasa yang menghubungkan kita.
+        </p>
+
+    </div>
+
+
+    <div class="footer-links">
+
+        <a href="#menu">
+            Menu
+        </a>
+
+        <a href="#about">
+            About
+        </a>
+
+        <a href="#promo">
+            Promo
+        </a>
+
+        <a href="#contact">
+            Contact
+        </a>
+
+    </div>
+
+
+    <small>
+
+        © 2026 Tatai Kusmiati Kuliner
+
+    </small>
+
+</footer>
+
+
+<!-- ================= WHATSAPP ================= -->
+
+<a
+    class="whatsapp"
+    href="https://wa.me/6282118856097?text=Halo%20kak!!%20aku%20mau%20pesan%20nih%20menu%20makanan%20di%20resto%20ini%20ya..."
+    target="_blank"
+>
+
+    💬
+
+</a>
+
+
+<div
+    class="toast"
+    id="toast"
+></div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
